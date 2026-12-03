@@ -176,7 +176,7 @@ Nada em `dados/` é versionado: os termos do Yahoo Finance e da Bloomberg não p
 **Instalação.** Recomendo um ambiente conda próprio. No Windows, misturar pandas do pip com o Anaconda pode ser bloqueado pelo controle de aplicativos.
 
 ```bash
-git clone https://github.com/[SEU-USUARIO]/transfer-entropy-portfolios.git
+git clone https://github.com/Guifranca1/transfer-entropy-portfolios.git
 cd transfer-entropy-portfolios
 conda env create -f environment.yml && conda activate te-carteiras    # ou: pip install -r requirements.txt
 pytest -q testes                                                        # ~2 s
