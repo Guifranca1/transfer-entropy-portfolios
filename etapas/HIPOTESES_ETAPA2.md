@@ -21,7 +21,7 @@ Todas são TE defasada ($Y_t \rightarrow X_{t+1}$), com histórico de 1 passo:
 | M3 | TE de Rényi | Mesmos tercis de M0, com $\alpha = 0{,}5$ (Jizba, Kleinert e Shefaat, 2012), que dá mais peso aos eventos raros |
 | M4 | Kraskov (KSG) | Retornos contínuos, sem discretizar. Estimador do JIDT (Lizier, 2014), com 4 vizinhos |
 
-**Teste de significância:** o mesmo para todas as medidas. A fonte é embaralhada 39 vezes; a aresta é significativa se $p = (\#\{TE_{emb} \geq TE\} + 1)/40 \leq 0{,}05$. Sob independência, cerca de 5% dos pares passam.
+**Teste de significância:** o mesmo para todas as medidas. A fonte é embaralhada 39 vezes; a aresta é significativa se $p = \left(1 + \sum_{r=1}^{39} \mathbf{1}[TE_{emb,r} \geq TE]\right)/40 \leq 0{,}05$. Sob independência, cerca de 5% dos pares passam.
 
 ## Desenho (fixado antes de rodar)
 

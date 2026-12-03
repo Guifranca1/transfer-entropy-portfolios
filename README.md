@@ -9,9 +9,17 @@ O projeto foi feito em quatro passos:
 3. Refiz o *backtest* de 2000 a 2026, sem informação futura.
 4. Testei a TE em **cinco etapas com hipóteses registradas antes dos cálculos**, no S&P 500, na B3 e em 19 índices de bolsas.
 
-📄 **Artigo completo:** [`ARTIGO.md`](ARTIGO.md) · [`artigo.pdf`](artigo.pdf)
-🗂️ **Pré-registros e relatórios de cada etapa:** [`etapas/`](etapas/)
-🕸️ **Metodologia das redes (estruturação, cálculo e visualização dos nós):** [`docs/METODOLOGIA_REDES.md`](docs/METODOLOGIA_REDES.md)
+## Documentação
+
+| | Documento | O que você encontra |
+|---|---|---|
+| 📄 | **[Artigo](ARTIGO.md)** · [PDF](artigo.pdf) | O texto completo: auditoria do TCC, *backtest* corrigido, as cinco etapas, discussão e limitações |
+| 🧮 | **[Metodologia da TE, da LETE e das carteiras](docs/METODOLOGIA_TE_LETE.md)** | Como a TE e as três versões da LETE são calculadas, as matrizes de risco, a otimização, o protocolo do *backtest* e os testes estatísticos |
+| 🕸️ | **[Metodologia das redes](docs/METODOLOGIA_REDES.md)** | Como as redes são construídas, as métricas dos nós e da rede e as escolhas de visualização |
+| 🗂️ | **[Pré-registros e relatórios](etapas/)** | As hipóteses escritas antes de cada etapa e os relatórios que as confrontam com os resultados |
+| 🧾 | **[Código original do TCC](codigo_original/)** | Os scripts MATLAB de 2021, como foram entregues |
+
+**Por onde começar:** a [tabela de resultados](#resultado-em-uma-tabela) logo abaixo dá a visão geral em um minuto. O artigo conta a história completa, e os dois documentos de metodologia explicam cada cálculo.
 
 > **English summary.** An audit of my undergraduate thesis shows that its "transfer-entropy portfolios beat Markowitz" result came from look-ahead bias and in-sample evaluation. A walk-forward rebuild on point-in-time S&P 500 data (2001–2026) and five pre-registered follow-up studies find that transfer entropy (bivariate, volatility, ordinal, Rényi, Kraskov and multivariate) and related network methods (Granger, PCMCI, Diebold-Yilmaz) never improve minimum-variance portfolios, crisis timing or Sharpe ratios versus the index. It does detect a strong, stable information-flow network among stock indices in different time zones, the setting the lagged TE was designed for. Side finding: Rényi TE with source-shuffling surrogates creates false links when series are contemporaneously correlated.
 
@@ -133,7 +141,7 @@ flowchart LR
 - sementes fixas;
 - testes estatísticos definidos antes dos resultados.
 
-**Fórmulas e escolhas** (detalhes no [artigo](ARTIGO.md#3-fundamentos)):
+**Fórmulas e escolhas** (detalhes em [Metodologia da TE, da LETE e das carteiras](docs/METODOLOGIA_TE_LETE.md) e [Metodologia das redes](docs/METODOLOGIA_REDES.md)):
 
 - **TE:** $I(X_{t+1}; Y_t \mid X_t)$, em tercis por ativo.
 - **ETE:** TE menos a média de 100 permutações da fonte (Marschinski e Kantz, 2002).
@@ -160,7 +168,9 @@ Nada em `dados/` é versionado: os termos do Yahoo Finance e da Bloomberg não p
 ├── README.md
 ├── ARTIGO.md / artigo.pdf          # artigo consolidado
 ├── etapas/                         # pré-registros (HIPOTESES_*) e relatórios (RESULTADOS_*) das etapas 1–5
-├── docs/METODOLOGIA_REDES.md       # como as redes são construídas, medidas e desenhadas
+├── docs/
+│   ├── METODOLOGIA_TE_LETE.md      # TE, LETE, matrizes de risco, otimização, backtest e testes
+│   └── METODOLOGIA_REDES.md        # redes: construção, métricas dos nós e visualização
 ├── codigo/
 │   ├── baixar_dados.py, baixar_etapa5.py      # montagem das bases (dados/ não é versionado)
 │   ├── dados_base.py, base_original.py        # leitura das bases

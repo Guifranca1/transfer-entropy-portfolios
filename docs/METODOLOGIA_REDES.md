@@ -96,10 +96,10 @@ $$
 ETE_{Y\to X} = TE_{Y\to X} - \frac{1}{N_R}\sum_{r=1}^{N_R} TE_{Y^{(r)}\to X}.
 $$
 
-**p-valor de permutação.**
+**p-valor de permutação** (proporção de embaralhamentos com TE pelo menos tão alta quanto a observada; $\mathbf{1}[\cdot]$ vale 1 quando a condição é verdadeira):
 
 $$
-p = \frac{\#\{TE_{Y^{(r)}\to X} \ge TE_{Y\to X}\} + 1}{N_R + 1}.
+p = \frac{1 + \sum_{r=1}^{N_R} \mathbf{1}\left[TE_{Y^{(r)}\to X} \ge TE_{Y\to X}\right]}{N_R + 1},
 $$
 
 **Regra da aresta:**
@@ -147,7 +147,7 @@ A ideia é que nós pouco conectados transmitem e recebem menos choques. Nos tes
 
 | Métrica | Definição | Uso |
 |---|---|---|
-| **Densidade** | $D = \dfrac{\#\text{arestas}}{N(N-1)}$ | quanto a rede está interligada; linha de base de 5% (fig3, Etapa 3) |
+| **Densidade** | $D = \dfrac{\text{número de arestas}}{N(N-1)}$ | quanto a rede está interligada; linha de base de 5% (fig3, Etapa 3) |
 | **Densidade em excesso** | $D - 0{,}05$ | quanto acima do acaso |
 | **Persistência** | $\dfrac{P(\text{aresta em } w+1 \mid \text{aresta em } w)}{D_{w+1}}$ | se as **mesmas** arestas reaparecem no ano seguinte além do acaso; vale cerca de 1 para arestas aleatórias |
 | **Frequência da aresta** | fração dos anos em que a aresta $j \to i$ aparece | estabilidade de cada ligação ao longo de 26 anos (Etapa 5, fig8 e fig9) |
