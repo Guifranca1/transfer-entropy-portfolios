@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se usar este código ou os resultados, cite assim."
+title: "Transferência de Entropia na construção de carteiras: revisão metodológica e cinco testes pré-registrados"
+authors:
+  - family-names: "Castro"
+    given-names: "Guilherme França de"
+date-released: 2026-12-03
+license: MIT
+type: software

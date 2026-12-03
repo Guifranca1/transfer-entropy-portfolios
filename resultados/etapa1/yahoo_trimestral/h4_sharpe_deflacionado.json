@@ -1,0 +1,10 @@
+{
+ "Sharpe_anual_melhor": 0.6867587269175592,
+ "Sharpe_anual_esperado_maximo_sob_H0": 0.3297982219380037,
+ "n_tentativas": 185,
+ "DSR": 0.9650628941774454,
+ "carteira": "janelas_k2_nr30 | LETE original (sem look-ahead) | avessa (GMV) | top-5 (como no TCC)",
+ "DSR_se_N=10": 0.9942157557613212,
+ "DSR_se_N=50": 0.9819643813203365,
+ "DSR_se_N=100": 0.9738516107917576
+}

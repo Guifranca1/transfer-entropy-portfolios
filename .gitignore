@@ -1,0 +1,8 @@
+# dados de terceiros (não redistribuir) e saídas intermediárias
+dados/
+saidas/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store

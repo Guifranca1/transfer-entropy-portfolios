@@ -1,0 +1,11 @@
+{
+ "sucesso": false,
+ "n_janelas": 104,
+ "n_dias": 6504,
+ "universo_min_mediana_max": [
+  17,
+  68,
+  91
+ ],
+ "inicio": "2000-12-21"
+}

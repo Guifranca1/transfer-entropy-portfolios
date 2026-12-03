@@ -1,0 +1,9 @@
+{
+ "Sharpe_anual_melhor": 0.44015715427867297,
+ "Sharpe_anual_esperado_maximo_sob_H0": 0.31185575606786786,
+ "n_tentativas": 159.0,
+ "DSR": 0.7437199612519113,
+ "carteira": "janelas_k3_nr30_passo21 | 1/N | avessa (GMV) | todos os pesos",
+ "PSR_sem_deflacao": 0.9876666757902515,
+ "n_com_IR_positivo": 80
+}

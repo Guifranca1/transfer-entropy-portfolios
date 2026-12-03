@@ -1,0 +1,38 @@
+{
+ "DY": {
+  "n_dentro": 310,
+  "coef_D_desvio_padrao": -0.031216088820417865,
+  "t_HAC_D": -0.39725865013820943,
+  "p_HAC_D": 0.6911767362694228,
+  "R2_dentro_B": 0.4496586203846642,
+  "n_fora": 250,
+  "inicio_fora": "2006-01-09",
+  "MSE_A": 0.1670556916472762,
+  "MSE_B": 0.16853793408544357,
+  "R2_fora_B_sobre_A": -0.008872744313896064,
+  "t_Clark_West": -1.8488119734038166,
+  "p_Clark_West_unilateral": 0.9677575160838155,
+  "sucesso": false,
+  "correlacao_com_rho": 0.9570570543532999,
+  "correlacao_com_lrv63": 0.42725115633606053,
+  "p_Clark_West_Holm": 0.9677575160838155
+ },
+ "Granger": {
+  "n_dentro": 310,
+  "coef_D_desvio_padrao": 0.032965394502731296,
+  "t_HAC_D": 1.408984313865834,
+  "p_HAC_D": 0.1588398064728942,
+  "R2_dentro_B": 0.4521716937680975,
+  "n_fora": 250,
+  "inicio_fora": "2006-01-09",
+  "MSE_A": 0.1670556916472762,
+  "MSE_B": 0.17116210810522126,
+  "R2_fora_B_sobre_A": -0.02458112272292645,
+  "t_Clark_West": 1.7593892543444771,
+  "p_Clark_West_unilateral": 0.03925570791635247,
+  "sucesso": false,
+  "correlacao_com_rho": 0.48289414095354327,
+  "correlacao_com_lrv63": 0.502952147544108,
+  "p_Clark_West_Holm": 0.07851141583270493
+ }
+}

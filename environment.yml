@@ -1,0 +1,24 @@
+# Ambiente conda recomendado (evita misturar pacotes do pip com os do Anaconda no Windows).
+# conda env create -f environment.yml && conda activate te-carteiras
+name: te-carteiras
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - arch-py
+  - cvxpy
+  - clarabel
+  - matplotlib
+  - yfinance
+  - requests
+  - openpyxl
+  - pytest
+  - jpype1
+  - pip
+  - pip:
+      - tigramite

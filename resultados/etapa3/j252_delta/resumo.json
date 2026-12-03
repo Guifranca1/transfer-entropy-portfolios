@@ -1,0 +1,34 @@
+{
+ "janela": 252,
+ "variante": "delta",
+ "H1": {
+  "n_dentro": 309,
+  "coef_D_desvio_padrao": 0.009069477611859608,
+  "t_HAC_D": 0.4275798594954379,
+  "p_HAC_D": 0.6689570318503846,
+  "R2_dentro_B": 0.4481061693692149,
+  "n_fora": 249,
+  "inicio_fora": "2006-02-08",
+  "MSE_A": 0.16795759621308026,
+  "MSE_B": 0.17011231831163873,
+  "R2_fora_B_sobre_A": -0.012828964852681368,
+  "t_Clark_West": -1.4975185472086332,
+  "p_Clark_West_unilateral": 0.9328708083808507,
+  "sucesso": false
+ },
+ "H2": {
+  "n_fora": 246,
+  "meses_com_evento": 37,
+  "episodios_fora": 12,
+  "AUC_A": 0.6186473554894607,
+  "AUC_B": 0.6107590844432951,
+  "dif_AUC": -0.007888271046165629,
+  "IC95_dif": [
+   -0.022336330603787823,
+   0.0037683329900017005
+  ],
+  "p_unilateral": 0.9044,
+  "sucesso": false
+ },
+ "H3_sucesso": false
+}

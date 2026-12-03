@@ -1,0 +1,17 @@
+# Versões usadas nos resultados do artigo (dezembro de 2026). Versões próximas devem funcionar.
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+arch>=7.0
+cvxpy>=1.5
+clarabel>=0.7
+matplotlib>=3.8
+yfinance>=0.2.40
+requests>=2.31
+openpyxl>=3.1          # só para ler a base original (.xlsx), que não é redistribuída
+tigramite>=5.2         # PCMCI (Etapa 4)
+pytest>=8.0
+# opcional: estimador de Kraskov (Etapa 2) e teste contra o JIDT
+# jpype1>=1.5   + infodynamics.jar do JIDT, com o caminho em JIDT_JAR

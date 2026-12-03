@@ -1,0 +1,51 @@
+carteira,comparacao,dif_Sharpe,IC95_inf,IC95_sup,p_valor
+Markowitz amostral | avessa (GMV) | todos os pesos,vs 1/N,-0.08554053021202429,-0.3512408407653927,0.17334200670664823,0.537
+Markowitz amostral | avessa (GMV) | top-5 (como no TCC),vs Markowitz GMV,-0.05385432602638324,-0.22192890911792862,0.10311198316660584,0.513
+Markowitz amostral | avessa (GMV) | top-5 (como no TCC),vs 1/N,-0.13939485623840753,-0.4873047346980324,0.19001729182308455,0.43
+Markowitz amostral | moderada | todos os pesos,vs Markowitz GMV,-0.08104382228500334,-0.27852835081783417,0.11267488846981402,0.397
+Markowitz amostral | moderada | todos os pesos,vs 1/N,-0.16658435249702763,-0.46068835838026917,0.10134980243952224,0.235
+Markowitz amostral | moderada | top-5 (como no TCC),vs Markowitz GMV,-0.17151869094380884,-0.422960094194925,0.058381856084630326,0.151
+Markowitz amostral | moderada | top-5 (como no TCC),vs 1/N,-0.25705922115583313,-0.6134198980286597,0.05991185301655973,0.115
+Markowitz amostral | tomadora | todos os pesos,vs Markowitz GMV,-0.21152187071610423,-0.5495610878497681,0.09937142825258338,0.178
+Markowitz amostral | tomadora | todos os pesos,vs 1/N,-0.2970624009281285,-0.5997897629122049,-0.007272415358841655,0.041
+Markowitz amostral | tomadora | top-5 (como no TCC),vs Markowitz GMV,-0.25878165431421085,-0.6191878318462799,0.08616292811345548,0.13
+Markowitz amostral | tomadora | top-5 (como no TCC),vs 1/N,-0.3443221845262352,-0.6805995551177795,-0.021184713166620763,0.034
+Ledoit-Wolf | avessa (GMV) | todos os pesos,vs Markowitz GMV,0.02960685272499769,-0.002962877652098517,0.06683992329972399,0.09
+Ledoit-Wolf | avessa (GMV) | todos os pesos,vs 1/N,-0.0559336774870266,-0.29876768344241483,0.19073080231341769,0.675
+Ledoit-Wolf | avessa (GMV) | top-5 (como no TCC),vs Markowitz GMV,0.02275903051599598,-0.1656751030212714,0.19444585116303698,0.81
+Ledoit-Wolf | avessa (GMV) | top-5 (como no TCC),vs 1/N,-0.06278149969602831,-0.42799448151669756,0.27866608677682325,0.752
+Ledoit-Wolf | moderada | todos os pesos,vs Markowitz GMV,-0.04879066670697785,-0.24301552046862182,0.1397324277383246,0.587
+Ledoit-Wolf | moderada | todos os pesos,vs 1/N,-0.13433119691900214,-0.41284961366122896,0.1223651237284026,0.339
+Ledoit-Wolf | moderada | top-5 (como no TCC),vs Markowitz GMV,-0.1357279120271725,-0.395692629180378,0.10161267615272762,0.269
+Ledoit-Wolf | moderada | top-5 (como no TCC),vs 1/N,-0.22126844223919678,-0.5736711771530885,0.09514776023931013,0.172
+Ledoit-Wolf | tomadora | todos os pesos,vs Markowitz GMV,-0.19292596443128068,-0.525249317066066,0.11169077570479294,0.21
+Ledoit-Wolf | tomadora | todos os pesos,vs 1/N,-0.278466494643305,-0.5773324386142115,0.005509693560031942,0.056
+Ledoit-Wolf | tomadora | top-5 (como no TCC),vs Markowitz GMV,-0.25830033554503934,-0.6199567448560187,0.08790871194803405,0.138
+Ledoit-Wolf | tomadora | top-5 (como no TCC),vs 1/N,-0.34384086575706363,-0.6818671908488877,-0.022507574279476927,0.038
+LETE original (sem look-ahead) | avessa (GMV) | todos os pesos,vs Markowitz GMV,0.0671557440243255,-0.0642983686500845,0.21235997099996126,0.319
+LETE original (sem look-ahead) | avessa (GMV) | todos os pesos,vs 1/N,-0.018384786187698787,-0.1952439193448395,0.17070656041544052,0.89
+LETE original (sem look-ahead) | avessa (GMV) | top-5 (como no TCC),vs Markowitz GMV,-0.07883270019955108,-0.2534530286707257,0.09444236657444305,0.386
+LETE original (sem look-ahead) | avessa (GMV) | top-5 (como no TCC),vs 1/N,-0.16437323041157537,-0.4992067617775241,0.17051384806381586,0.363
+LETE original (sem look-ahead) | moderada | todos os pesos,vs Markowitz GMV,-0.0028491061233000825,-0.20303492936370549,0.18968792337732823,0.963
+LETE original (sem look-ahead) | moderada | todos os pesos,vs 1/N,-0.08838963633532437,-0.29385551275527644,0.11249520470892439,0.436
+LETE original (sem look-ahead) | moderada | top-5 (como no TCC),vs Markowitz GMV,-0.12545271643269384,-0.399063293848783,0.1430733743243442,0.345
+LETE original (sem look-ahead) | moderada | top-5 (como no TCC),vs 1/N,-0.21099324664471814,-0.5560590527397063,0.12263444196797238,0.22
+LETE original (sem look-ahead) | tomadora | todos os pesos,vs Markowitz GMV,-0.15406377024834111,-0.47569071366866594,0.1512664630390594,0.301
+LETE original (sem look-ahead) | tomadora | todos os pesos,vs 1/N,-0.2396043004603654,-0.5068660868973763,0.0023999913128667965,0.054
+LETE original (sem look-ahead) | tomadora | top-5 (como no TCC),vs Markowitz GMV,-0.3223342445438592,-0.6784347552420679,0.0148985591165371,0.063
+LETE original (sem look-ahead) | tomadora | top-5 (como no TCC),vs 1/N,-0.4078747747558835,-0.7224583248118619,-0.09817503427508607,0.009
+LETE corrigida | avessa (GMV) | todos os pesos,vs Markowitz GMV,-0.01676892996833257,-0.10388069626039889,0.08492590042463506,0.731
+LETE corrigida | avessa (GMV) | todos os pesos,vs 1/N,-0.10230946018035686,-0.3677072396543024,0.16331612372834542,0.492
+LETE corrigida | avessa (GMV) | top-5 (como no TCC),vs Markowitz GMV,-0.0684144759389747,-0.23276249219991624,0.09718549982320278,0.424
+LETE corrigida | avessa (GMV) | top-5 (como no TCC),vs 1/N,-0.153955006150999,-0.49939807039649303,0.17156160798709952,0.393
+LETE corrigida | moderada | todos os pesos,vs Markowitz GMV,-0.08339831402030085,-0.28768424373558144,0.11710275549614296,0.4
+LETE corrigida | moderada | todos os pesos,vs 1/N,-0.16893884423232514,-0.4523098542834259,0.096129352718489,0.24
+LETE corrigida | moderada | top-5 (como no TCC),vs Markowitz GMV,-0.13886634982260015,-0.37901643820278486,0.10211125426562423,0.247
+LETE corrigida | moderada | top-5 (como no TCC),vs 1/N,-0.22440688003462445,-0.569049849398944,0.11460940375851478,0.194
+LETE corrigida | tomadora | todos os pesos,vs Markowitz GMV,-0.24769390402061373,-0.5837059688511355,0.058692958218579706,0.11
+LETE corrigida | tomadora | todos os pesos,vs 1/N,-0.333234434232638,-0.6452276114776218,-0.049299763028021894,0.027
+LETE corrigida | tomadora | top-5 (como no TCC),vs Markowitz GMV,-0.34073012960703997,-0.6894910883449409,-0.012267941757575689,0.042
+LETE corrigida | tomadora | top-5 (como no TCC),vs 1/N,-0.4262706598190643,-0.7549552685734888,-0.11148165686656737,0.008
+Periferia da rede TE causal | avessa (GMV) | todos os pesos,vs Markowitz GMV,0.10129210243008041,-0.07663863220826733,0.30868850192407726,0.288
+Periferia da rede TE causal | avessa (GMV) | todos os pesos,vs 1/N,0.01575157221805612,-0.2236040276173975,0.2667747591430691,0.844
+1/N | avessa (GMV) | todos os pesos,vs Markowitz GMV,0.08554053021202429,-0.17334200670664845,0.3512408407653923,0.537

@@ -1,0 +1,25 @@
+passo,metodo,CAGR,vol,Sharpe,DD,giro,dif,p
+Anual (252),Markowitz amostral,10.2,13.9,0.64,-36.1,77.0,,
+Anual (252),Ledoit-Wolf,10.0,13.8,0.63,-36.1,73.0,-0.005,0.67
+Anual (252),LETE original (sem look-ahead),10.1,14.2,0.62,-38.3,54.0,-0.014,0.81
+Anual (252),LETE corrigida,9.4,13.9,0.59,-38.8,73.0,-0.053,0.2
+Anual (252),Periferia da rede TE causal,9.1,15.0,0.54,-39.8,91.0,-0.1,0.13
+Anual (252),1/N,10.9,19.6,0.54,-57.7,12.0,-0.102,0.34
+Semestral (126),Markowitz amostral,8.7,13.6,0.55,-36.1,112.0,,
+Semestral (126),Ledoit-Wolf,8.8,13.5,0.56,-36.0,106.0,0.009,0.49
+Semestral (126),LETE original (sem look-ahead),9.5,14.0,0.59,-36.5,76.0,0.037,0.51
+Semestral (126),LETE corrigida,8.4,13.6,0.53,-38.9,112.0,-0.026,0.56
+Semestral (126),Periferia da rede TE causal,8.9,14.7,0.53,-40.5,166.0,-0.023,0.71
+Semestral (126),1/N,11.0,19.8,0.53,-57.9,16.0,-0.017,0.86
+Trimestral (63),Markowitz amostral,8.4,13.2,0.54,-37.5,156.0,,
+Trimestral (63),Ledoit-Wolf,8.6,13.1,0.56,-37.4,145.0,0.018,0.13
+Trimestral (63),LETE original (sem look-ahead),9.4,13.8,0.59,-36.6,104.0,0.051,0.36
+Trimestral (63),LETE corrigida,8.7,13.3,0.56,-38.9,167.0,0.016,0.68
+Trimestral (63),Periferia da rede TE causal,9.7,14.0,0.6,-36.0,281.0,0.061,0.4
+Trimestral (63),1/N,11.3,20.1,0.54,-57.9,22.0,0.004,1.0
+Mensal (21),Markowitz amostral,8.3,12.7,0.55,-38.5,262.0,,
+Mensal (21),Ledoit-Wolf,8.5,12.6,0.57,-38.1,239.0,0.019,0.18
+Mensal (21),LETE original (sem look-ahead),9.4,13.6,0.6,-37.8,173.0,0.047,0.46
+Mensal (21),LETE corrigida,8.8,12.8,0.58,-33.6,321.0,0.034,0.43
+Mensal (21),Periferia da rede TE causal,8.9,13.5,0.56,-34.6,717.0,0.014,0.86
+Mensal (21),1/N,11.4,20.3,0.55,-58.6,36.0,-0.003,0.97
