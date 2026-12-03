@@ -294,4 +294,4 @@ Veja também [`CITATION.cff`](CITATION.cff).
 
 O código está sob licença MIT ([`LICENSE`](LICENSE)). Os dados de preço pertencem aos respectivos provedores e não são redistribuídos. O trabalho original de 2021 teve orientação de Leonidas Sandoval Jr. (Insper).
 
-**Guilherme França de Castro** · [LinkedIn: SEU-LINK] · [E-MAIL]
+**Guilherme França de Castro** · 
