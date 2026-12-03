@@ -128,7 +128,7 @@ flowchart LR
 
 - **TE:** $I(X_{t+1}; Y_t \mid X_t)$, em tercis por ativo.
 - **ETE:** TE menos a média de 100 permutações da fonte (Marschinski e Kantz, 2002).
-- **LETE corrigida:** coeficiente de Linfoot $\operatorname{sinal}(\rho)\sqrt{1-e^{-2I}}$ e projeção na matriz semidefinida positiva mais próxima.
+- **LETE corrigida:** coeficiente de Linfoot $\mathrm{sinal}(\rho)\sqrt{1-e^{-2I}}$ e projeção na matriz semidefinida positiva mais próxima.
 - **Alinhamento pelos fusos (Etapa 5):** a fonte entra com o último fechamento anterior ao do alvo.
 - **Persistência de uma rede:** $P(\text{aresta no ano } w+1 \mid \text{aresta no ano } w)/D_{w+1}$. Vale cerca de 1 quando as arestas são ruído.
 
@@ -294,4 +294,4 @@ Veja também [`CITATION.cff`](CITATION.cff).
 
 O código está sob licença MIT ([`LICENSE`](LICENSE)). Os dados de preço pertencem aos respectivos provedores e não são redistribuídos. O trabalho original de 2021 teve orientação de Leonidas Sandoval Jr. (Insper).
 
-**Guilherme França de Castro** · [LinkedIn: SEU-LINK] · [E-MAIL]
+**Guilherme França de Castro** · 

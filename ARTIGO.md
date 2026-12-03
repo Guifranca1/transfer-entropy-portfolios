@@ -110,7 +110,7 @@ A versão corrigida faz três coisas:
 - projeta o resultado na matriz semidefinida positiva mais próxima.
 
 $$
-r^{I}_{ij} = \operatorname{sinal}(\rho_{ij})\,\sqrt{1 - e^{-2 I_{ij}}}, \qquad I_{ij} = \ln 2 \cdot \max\!\left(\tfrac{ETE_{ij} + ETE_{ji}}{2},\,0\right), \qquad \Sigma^{I} = D\,\mathcal{P}_{\succeq 0}(R^{I})\,D .
+r^{I}_{ij} = \mathrm{sinal}(\rho_{ij})\,\sqrt{1 - e^{-2 I_{ij}}}, \qquad I_{ij} = \ln 2 \cdot \max\!\left(\tfrac{ETE_{ij} + ETE_{ji}}{2},\,0\right), \qquad \Sigma^{I} = D\,\mathcal{P}_{\succeq 0}(R^{I})\,D .
 $$
 
 Para normais bivariadas, $r^{I} = \rho$.
