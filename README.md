@@ -176,7 +176,7 @@ Nada em `dados/` é versionado: os termos do Yahoo Finance e da Bloomberg não p
 **Instalação.** Recomendo um ambiente conda próprio. No Windows, misturar pandas do pip com o Anaconda pode ser bloqueado pelo controle de aplicativos.
 
 ```bash
-git clone https://github.com/[SEU-USUARIO]/transfer-entropy-portfolios.git
+git clone https://github.com/Guifranca1/transfer-entropy-portfolios.git
 cd transfer-entropy-portfolios
 conda env create -f environment.yml && conda activate te-carteiras    # ou: pip install -r requirements.txt
 pytest -q testes                                                        # ~2 s
@@ -287,7 +287,7 @@ python fig_etapa5.py
 ```
 Castro, G. F. (2026). Transferência de Entropia na construção de carteiras: revisão metodológica
 e cinco testes pré-registrados (S&P 500, B3 e índices globais, 2000–2026).
-GitHub: [SEU-USUARIO]/transfer-entropy-portfolios.
+GitHub: Guifranca1/transfer-entropy-portfolios.
 ```
 
 Veja também [`CITATION.cff`](CITATION.cff).
