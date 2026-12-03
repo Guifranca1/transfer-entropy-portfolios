@@ -287,7 +287,7 @@ python fig_etapa5.py
 ```
 Castro, G. F. (2026). Transferência de Entropia na construção de carteiras: revisão metodológica
 e cinco testes pré-registrados (S&P 500, B3 e índices globais, 2000–2026).
-GitHub: [SEU-USUARIO]/transfer-entropy-portfolios.
+GitHub: Guifranca1/transfer-entropy-portfolios.
 ```
 
 Veja também [`CITATION.cff`](CITATION.cff).
