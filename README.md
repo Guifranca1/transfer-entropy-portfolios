@@ -11,6 +11,7 @@ O projeto foi feito em quatro passos:
 
 📄 **Artigo completo:** [`ARTIGO.md`](ARTIGO.md) · [`artigo.pdf`](artigo.pdf)
 🗂️ **Pré-registros e relatórios de cada etapa:** [`etapas/`](etapas/)
+🕸️ **Metodologia das redes (estruturação, cálculo e visualização dos nós):** [`docs/METODOLOGIA_REDES.md`](docs/METODOLOGIA_REDES.md)
 
 > **English summary.** An audit of my undergraduate thesis shows that its "transfer-entropy portfolios beat Markowitz" result came from look-ahead bias and in-sample evaluation. A walk-forward rebuild on point-in-time S&P 500 data (2001–2026) and five pre-registered follow-up studies find that transfer entropy (bivariate, volatility, ordinal, Rényi, Kraskov and multivariate) and related network methods (Granger, PCMCI, Diebold-Yilmaz) never improve minimum-variance portfolios, crisis timing or Sharpe ratios versus the index. It does detect a strong, stable information-flow network among stock indices in different time zones, the setting the lagged TE was designed for. Side finding: Rényi TE with source-shuffling surrogates creates false links when series are contemporaneously correlated.
 
@@ -91,9 +92,17 @@ Três previsões registradas erraram, e isso está nos relatórios.
 
 ![Etapas 2 e 4](figuras/fig7_etapa4_persistencia.png)
 
+O mesmo resultado, desenhado com nós e arestas: 30 ações em anos calmos. A correlação tem grupos claros; a rede de TE espalha arestas que quase não se repetem no ano seguinte (4 repetidas, quando o acaso daria 3,4).
+
+![Redes de 30 ações](figuras/fig10_redes_acoes_grafo.png)
+
 **Etapa 5 — entre bolsas de fusos diferentes, a TE alinhada encontra uma rede forte e estável:**
 
 ![Etapa 5](figuras/fig8_etapa5_rede_indices.png)
+
+As 39 arestas que aparecem em pelo menos 80% dos anos. Nenhuma liga mercados da mesma região:
+
+![Rede de índices](figuras/fig9_rede_indices_grafo.png)
 
 **Achado de método (Etapa 2).** A TE de Rényi testada por embaralhamento da fonte acusa **29% de arestas falsas** quando as séries têm correlação de 0,6 no mesmo dia, sem nenhuma transferência defasada.
 
@@ -151,6 +160,7 @@ Nada em `dados/` é versionado: os termos do Yahoo Finance e da Bloomberg não p
 ├── README.md
 ├── ARTIGO.md / artigo.pdf          # artigo consolidado
 ├── etapas/                         # pré-registros (HIPOTESES_*) e relatórios (RESULTADOS_*) das etapas 1–5
+├── docs/METODOLOGIA_REDES.md       # como as redes são construídas, medidas e desenhadas
 ├── codigo/
 │   ├── baixar_dados.py, baixar_etapa5.py      # montagem das bases (dados/ não é versionado)
 │   ├── dados_base.py, base_original.py        # leitura das bases
@@ -162,6 +172,7 @@ Nada em `dados/` é versionado: os termos do Yahoo Finance e da Bloomberg não p
 │   ├── backtest.py, backtest_base_original.py, avaliar.py, comparar_frequencias.py
 │   ├── etapa1.py, etapa2_h1.py, etapa2_h23.py, etapa3_sinais.py, etapa3_testes.py,
 │   │   etapa4.py, etapa5_indices.py, etapa5_b3.py
+│   ├── fig_redes.py                           # grafos com nós e arestas (fig9, fig10)
 │   └── figuras.py, fig_etapa1.py … fig_etapa5.py
 ├── testes/test_metodos.py          # 14 testes (pytest)
 ├── resultados/                     # CSV/JSON de cada análise (parte I por frequência; etapa1 … etapa5)
@@ -228,6 +239,9 @@ python fig_etapa4.py
 python etapa5_indices.py h1 && python etapa5_indices.py h2
 python etapa5_b3.py h3 && python etapa5_b3.py h4 && LIMIAR_ERRO=0.30 python etapa5_b3.py h4
 python fig_etapa5.py
+
+# Grafos das redes (fig9 e fig10; ver docs/METODOLOGIA_REDES.md)
+python fig_redes.py
 ```
 
 **Detalhes de execução:**

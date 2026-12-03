@@ -8,6 +8,7 @@ arch>=7.0
 cvxpy>=1.5
 clarabel>=0.7
 matplotlib>=3.8
+networkx>=3.0          # desenho das redes (fig_redes.py)
 yfinance>=0.2.40
 requests>=2.31
 openpyxl>=3.1          # só para ler a base original (.xlsx), que não é redistribuída

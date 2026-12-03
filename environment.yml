@@ -14,6 +14,7 @@ dependencies:
   - cvxpy
   - clarabel
   - matplotlib
+  - networkx
   - yfinance
   - requests
   - openpyxl
